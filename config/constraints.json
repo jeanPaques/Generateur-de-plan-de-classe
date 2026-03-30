@@ -1,0 +1,17 @@
+{
+  "front_rows": [
+    1,
+    2
+  ],
+  "back_rows": [
+    3,
+    4
+  ],
+  "absent_students": [],
+  "not_adjacent": [],
+  "must_be_adjacent": [],
+  "front_students": [],
+  "back_students": [],
+  "column_restrictions": {},
+  "locked_seats": []
+}

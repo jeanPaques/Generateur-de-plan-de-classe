@@ -1,0 +1,25 @@
+{
+  "room_name": "Salle 4x3 - version professeur",
+  "teacher_desk": {
+    "anchor": "front_left",
+    "description": "Bureau du professeur devant la rangee 1, colle a la colonne gauche."
+  },
+  "rows": [1, 2, 3, 4],
+  "columns": [
+    {
+      "id": "left",
+      "label": "Gauche",
+      "seat_count": 2
+    },
+    {
+      "id": "center",
+      "label": "Centre",
+      "seat_count": 3
+    },
+    {
+      "id": "right",
+      "label": "Droite",
+      "seat_count": 2
+    }
+  ]
+}
