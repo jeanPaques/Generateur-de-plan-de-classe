@@ -15,14 +15,15 @@ from ..exporters.image_exporter import export_image
 from ..exporters.pdf_exporter import export_pdf
 from ..exporters.tabular_exporter import export_csv, export_excel
 from ..models import ConstraintConfig, RoomLayout, SeatCoordinate, SeatingPlan
+from ..utils import resource_path  
 
 
 class PlanningService:
     def __init__(self, project_root: Path) -> None:
         self.project_root = project_root
-        self.room_path = project_root / "config" / "room_layout.json"
-        self.constraints_path = project_root / "config" / "constraints.json"
-        self.students_path = project_root / "data" / "students.csv"
+        self.room_path = resource_path("config/room_layout.json")
+        self.constraints_path = resource_path("config/constraints.json")
+        self.students_path = resource_path("data/students.csv")
         self.room: RoomLayout
         self.roster: list[str]
         self.constraints: ConstraintConfig
